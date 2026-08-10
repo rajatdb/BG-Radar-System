@@ -1,15 +1,14 @@
 {
   "product_code": "NWR_BG_RADAR_PRO",
-  "latest_version": "v4.2",
+  "latest_version": "v4.3",
   "release_date": "2026-08-10",
-  "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v4.2/BG_Radar_System_v4.2_Setup.exe",
+  "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v4.3/BG_Radar_System_v4.3_Setup.exe",
   "update_notes": [
-    "Fixed 'NEW ALERTS' notification repeating on every app launch — alerts now persist correctly and show only once per genuinely new entry",
-    "Unified the update-history identity logic across new-entry detection, row highlighting, and delete tracking (previously used mismatched formats, causing missed highlights and re-appearing deleted logs)",
-    "Fixed 🆕 row highlighting in Update History tab not reliably matching newly detected entries",
-    "Fixed deleted history log entries occasionally reappearing after re-sync",
-    "Hardened local data storage (seen-alerts and deleted-logs memory) with atomic writes and automatic fallback to a writable app-data folder when installed in a restricted directory",
-    "Added silent error logging for storage failures to aid future diagnostics without interrupting the UI",
+    "Fixed app freezing/hanging for a few seconds on launch when network is slow or unreachable",
+    "Fixed the auto-update check freezing the entire window for several seconds on every launch — it now runs in the background",
+    "Live Sync is significantly faster — main sheet and history sheet now download at the same time instead of one after another",
+    "Sped up table loading and search on larger sheets (thousands of BG records now render much faster)",
+    "Fixed a crash when switching tabs before the first sync had finished",
     "General bug fixes and stability improvements"
   ]
 }
