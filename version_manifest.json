@@ -1,17 +1,15 @@
 {
   "product_code": "NWR_BG_RADAR_PRO",
-  "latest_version": "v4.1",
+  "latest_version": "v4.2",
   "release_date": "2026-08-10",
-  "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v4.1/BG_Radar_System_v4.1_Setup.exe",
+  "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v4.2/BG_Radar_System_v4.2_Setup.exe",
   "update_notes": [
-    "Complete UI overhaul with premium ttkbootstrap v4.0 design language",
-    "Codebase modularized into 4 core files (config.py, data_layer.py, ui_widgets.py, main_app.py) for better maintainability",
-    "Redesigned popup windows with cleaner layout and improved readability",
-    "Fixed search/filter lag caused by double-trigger on keystrokes and expensive per-row pandas operations",
-    "Patched NaN handling bug for full Python 3.14 compatibility",
-    "Integrated Inno Setup In-App Silent Auto-Updater Engine",
-    "Enhanced Excel Export performance with formatted cell styles",
-    "Optimized UI responsiveness and active network user tracking",
+    "Fixed 'NEW ALERTS' notification repeating on every app launch — alerts now persist correctly and show only once per genuinely new entry",
+    "Unified the update-history identity logic across new-entry detection, row highlighting, and delete tracking (previously used mismatched formats, causing missed highlights and re-appearing deleted logs)",
+    "Fixed 🆕 row highlighting in Update History tab not reliably matching newly detected entries",
+    "Fixed deleted history log entries occasionally reappearing after re-sync",
+    "Hardened local data storage (seen-alerts and deleted-logs memory) with atomic writes and automatic fallback to a writable app-data folder when installed in a restricted directory",
+    "Added silent error logging for storage failures to aid future diagnostics without interrupting the UI",
     "General bug fixes and stability improvements"
   ]
 }
