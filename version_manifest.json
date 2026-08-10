@@ -1,12 +1,17 @@
 {
   "product_code": "NWR_BG_RADAR_PRO",
-  "latest_version": "v3.5",
-  "release_date": "2026-08-07",
-  "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v3.5/BG_Radar_System_v3.5_Setup.exe",
+  "latest_version": "v4.1",
+  "release_date": "2026-08-10",
+  "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v4.1/BG_Radar_System_v4.1_Setup.exe",
   "update_notes": [
+    "Complete UI overhaul with premium ttkbootstrap v4.0 design language",
+    "Codebase modularized into 4 core files (config.py, data_layer.py, ui_widgets.py, main_app.py) for better maintainability",
+    "Redesigned popup windows with cleaner layout and improved readability",
+    "Fixed search/filter lag caused by double-trigger on keystrokes and expensive per-row pandas operations",
+    "Patched NaN handling bug for full Python 3.14 compatibility",
     "Integrated Inno Setup In-App Silent Auto-Updater Engine",
     "Enhanced Excel Export performance with formatted cell styles",
     "Optimized UI responsiveness and active network user tracking",
-    "Bug fixes and general stability improvements"
+    "General bug fixes and stability improvements"
   ]
 }
