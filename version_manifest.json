@@ -4,9 +4,6 @@
   "release_date": "2026-12-06",
   "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v5.0/Indian_Railways_BGRS_v5.0.0_Setup.exe",
   "update_notes": [
-    "Enterprise BGRS v5.0.0 with 2-Decimal AI Compliance Scoring & Repeat-Radar Tracking",
-    "Smart AI Department Normalization & Live India Deployment Map",
-    "Official Bilingual Draft Studio (English, Hindi & 2-Page PDF) + Dispatch Tracking",
-    "Seamless Non-Admin Auto-Updater with ZoneIdentifier Unblock & UAC Fallback"
+    "Enterprise BGRS v5.0.0 with 2-Decimal AI Compliance Scoring & Repeat-Radar Tracking. Smart AI Department Normalization & Live India Deployment Map. Official Bilingual Draft Studio (English, Hindi & 2-Page PDF) + Dispatch Tracking. Seamless Non-Admin Auto-Updater with Zone Identifier Unblock & UAC Fallback. Dealer Update History division filter, white/black official hover tooltips, button visibility, bank turnaround live calculation, sheet-scoped remarks, aur scrollable control bar."
   ]
 }
