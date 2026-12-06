@@ -1,14 +1,12 @@
 {
   "product_code": "NWR_BG_RADAR_PRO",
-  "latest_version": "v4.3",
-  "release_date": "2026-08-10",
-  "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v4.3/BG_Radar_System_v4.3_Setup.exe",
+  "latest_version": "v5.0.0",
+  "release_date": "2026-12-06",
+  "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v5.0/Indian_Railways_BGRS_v5.0.0_Setup.exe",
   "update_notes": [
-    "Fixed app freezing/hanging for a few seconds on launch when network is slow or unreachable",
-    "Fixed the auto-update check freezing the entire window for several seconds on every launch — it now runs in the background",
-    "Live Sync is significantly faster — main sheet and history sheet now download at the same time instead of one after another",
-    "Sped up table loading and search on larger sheets (thousands of BG records now render much faster)",
-    "Fixed a crash when switching tabs before the first sync had finished",
-    "General bug fixes and stability improvements"
+    "Enterprise BGRS v5.0.0 with 2-Decimal AI Compliance Scoring & Repeat-Radar Tracking",
+    "Smart AI Department Normalization (ADEN/BNW, GSU/S&T) & Live India Deployment Map",
+    "Official Bilingual Draft Studio (English, Hindi & 2-Page PDF) + Dispatch Tracking",
+    "Seamless Non-Admin Auto-Updater with Zone.Identifier Unblock & UAC Fallback"
   ]
 }
