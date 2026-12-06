@@ -5,8 +5,8 @@
   "download_url": "https://github.com/rajatdb/BG-Radar-System/releases/download/v5.0/Indian_Railways_BGRS_v5.0.0_Setup.exe",
   "update_notes": [
     "Enterprise BGRS v5.0.0 with 2-Decimal AI Compliance Scoring & Repeat-Radar Tracking",
-    "Smart AI Department Normalization (ADEN/BNW, GSU/S&T) & Live India Deployment Map",
+    "Smart AI Department Normalization & Live India Deployment Map",
     "Official Bilingual Draft Studio (English, Hindi & 2-Page PDF) + Dispatch Tracking",
-    "Seamless Non-Admin Auto-Updater with Zone.Identifier Unblock & UAC Fallback"
+    "Seamless Non-Admin Auto-Updater with ZoneIdentifier Unblock & UAC Fallback"
   ]
 }
