@@ -7,6 +7,6 @@
     "Enterprise BGRS v5.0.1 with Guest User / Officer Higher Authority Login Gate",
     "SSL-Resilient PySide6 Auto-Updater (certifi + Windows CA Store + Fallback)",
     "Command Centre Renewal (<=90d) Breakdown & Contractor Hover Tooltip Fixes",
-    "High-Contrast QMessageBox Dialog Buttons & Master Audit_Log 2FA Lock"
+    "High-Contrast QMessageBox Dialog Buttons, Master Audit_Log 2FA Lock & Dynamic Screen Size Responsive Dashboard"
   ]
 }
